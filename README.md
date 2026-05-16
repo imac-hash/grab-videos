@@ -5,7 +5,7 @@ Download videos from X/Twitter (and other sites) into a clean, Plex-friendly fol
 ## Install
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/grab-videos.git
+git clone https://github.com/imac-hash/grab-videos.git
 cd grab-videos
 bash install.sh
 source ~/.zshrc

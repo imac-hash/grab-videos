@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # install.sh — set up grab-videos on macOS
 # Usage: bash install.sh
-# Or one-liner: curl -fsSL https://raw.githubusercontent.com/YOU/grab-videos/main/install.sh | bash
+# Or one-liner: curl -fsSL https://raw.githubusercontent.com/imac-hash/grab-videos/main/install.sh | bash
 
 set -euo pipefail
 
